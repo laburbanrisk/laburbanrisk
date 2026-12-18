@@ -5,7 +5,7 @@
 
 Investigación independiente sobre arquitectura, territorio, valor inmobiliario y riesgo climático.
 
-[Web principal](https://musuq-kancha.pages.dev/) · [YouTube](https://www.youtube.com/@musuqkancha) · [LinkedIn](https://www.linkedin.com/in/musucancha/) · [Instagram](https://www.instagram.com/laburbanrisk/) · [Facebook](https://www.facebook.com/share/1FrgVChJwN/?mibextid=wwXIfr) · [TikTok](https://www.tiktok.com/@laburbanrisk) · [WhatsApp](https://wa.me/393444124465) · [Correo](mailto:musucancha@gmail.com)
+[Web principal](https://musuq-kancha.pages.dev/) · [YouTube](https://www.youtube.com/@musuqkancha) · [LinkedIn](https://www.linkedin.com/in/musucancha/) · [Instagram](https://www.instagram.com/laburbanrisk/) · [Facebook](https://www.facebook.com/laburbanrisk) · [TikTok](https://www.tiktok.com/@laburbanrisk) · [WhatsApp](https://wa.me/393444124465) · [Correo](mailto:musucancha@gmail.com)
 
 ## Instrumentos
 
